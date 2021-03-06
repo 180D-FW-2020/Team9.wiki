@@ -4,7 +4,7 @@ Smartify is an intelligent interactive player that plays the best smacking tunes
 Notice
 The following is manual for the version of Smartify on Github as of February 5/6th, 2021. The manual is bound to change given the updates to the project.
 
-#**Download and Setup**
+## **Download and Setup**
 To install the player (or use it with IMU as a controller), first clone the repo from https://github.com/180D-FW-2020/Team9
 
 You would also need to install the list of dependent python libraries. The process varies for anaconda and pip, so Dependent libraries are listed below, or on the README page of github.
@@ -15,33 +15,34 @@ For the current state of the Project, these are the main components:
 > 3. IMU controller
 > 4. Emotion Detection (inside Smartify Player)
  
-# **Project Dependencies**
+## **Project Dependencies**
 ### Smartify Music Player/Voice Controller: (You want to run the Smartify Music Player)
-> Python3 Download Python
-> VLC Media player (requires libvlc.dll) Download VLC
-> Installation is required on player device (as python-vlc depends on the dll)
-> python-vlc (pip install python-vlc)
-> youtube-dl (pip install youtube_dl)
-> pafy (pip install pafy)
-> Youtube-Search-Python (pip install youtube-search-python)
-> TinyTag (pip install tinytag)
-> Pandas (pip install pandas)
-> Speech_Recognition (pip install SpeechRecognition)
-> paho-mqtt (pip install paho-mqtt)
+* Python3 Download Python
+* VLC Media player (requires libvlc.dll) Download VLC
+* Installation is required on player device (as python-vlc depends on the dll)
+* python-vlc (pip install python-vlc)
+* youtube-dl (pip install youtube_dl)
+* pafy (pip install pafy)
+* Youtube-Search-Python (pip install youtube-search-python)
+* TinyTag (pip install tinytag)
+* Pandas (pip install pandas)
+* Speech_Recognition (pip install SpeechRecognition)
+* paho-mqtt (pip install paho-mqtt)
+
 ### Emotion Detection: (You want to use “Create Emotion Playlist Function” from Smartify Player)
-> Numpy (pip install numpy)
-> OpenCV (pip install opencv-python), with conda (conda install opencv)
-> Tensorflow (pip install tensorflow) WARNING: this library is large, and will take a lot of space!
+* Numpy (pip install numpy)
+* OpenCV (pip install opencv-python), with conda (conda install opencv)
+* Tensorflow (pip install tensorflow) WARNING: this library is large, and will take a lot of space!
 IMPORTANT NOTE: To use Emotion_Detection Feature in the Music Player, model.h5 (tensorflow model) is required. 
 
 Link to the most recent version of model.h5 will be inside modules/emotionDetection/EmotionDetection_README.md
 Download the model.h5, and place it in modules/emotionDetection/model.h5
 
 Controller (IMU): You want to use BerryIMU as your Smartify Controller
-> Python3 Download Python
-> paho-mqtt (pip install paho-mqtt)
+* Python3 Download Python
+* paho-mqtt (pip install paho-mqtt)
  
-# **How to Run the Modules**
+## **How to Run the Modules**
 > 1. Smartify Music Player  -> gui_music_player.py
 > To run the player, simply run with python gui_music_player.py
 > 2. IMU controller -> /modules/IMUControl/gesture.py 
@@ -50,7 +51,7 @@ Controller (IMU): You want to use BerryIMU as your Smartify Controller
 > Run with python -m VoiceRecognition.speechRun [optional_room_name] in /modules
 > 4. Emotion Detection module can be used directly from the Smartify Music player.
 
-# **Player Overview**
+## **Player Overview**
 > 1. Play/Pause button
 > 2. Stop button
 > 3. Previous song button
@@ -68,12 +69,12 @@ Controller (IMU): You want to use BerryIMU as your Smartify Controller
 
 Note: Visuals of the player may vary by OS. Current model is not the final product.
 
-#**Initialize the Player**
+##**Initialize the Player**
 In order to play songs from your Smartify Player, you will need to do 2 things:
 Load the directory of songs
 Create a Playlist
 
-## Add Song Directory (Load the directory of songs)
+### Add Song Directory (Load the directory of songs)
 Load your song directory by adding the parent song directory from the menu; On the menu, click “File->Add Song Directory”. All .mp3  or .wav files in the directory (or in subfolders) will be added to Smartify.
 
 (Optional) Import/Export Emotion Data (Load directory from existing data)
@@ -81,46 +82,46 @@ If you want to use existing Smartify data to add the song directories, On the me
 
 Smartify Data is just a simple .csv file (comma-separated-value). Changing the “emotion” field in the .csv file will allow users to customize their playlist when using the Emotion-Detection Module. (Don’t forget to import Emotion Data in this case!)
 
-# **Smartify Player GUI Interface: Solouser Player**
+## **Smartify Player GUI Interface: Solouser Player**
 
-## Create a Playlist
+### Create a Playlist
 There are 2 ways to create a playlist:
 > 1. Random Playlist (Button 5) 
 > 2. Emotion-based Playlist (Button 6)
 > Read the next page for more instructions.
 
-## Playing/Pausing Songs (1-4, 13) 
+### Playing/Pausing Songs (1-4, 13) 
 Now that you loaded the songs and created a playlist, the typical Music Player buttons (Buttons 1-4) should work properly. Simply click on the command you want to use.
 	
 To skip to a timestamp you want, simply drag the time slider (Button 13) to where you desire.
 Smartify Player GUI Interface: Solouser Player
 
-## Emotion Detection (6)
+### Emotion Detection (6)
 Emotion Detection is a feature of the Smartify music player that allows the player to recognise your current emotion and plays a playlist of songs that matches your current emotions from the preset songs labeled to that emotion.
 
-## Random Playlist (5)
+### Random Playlist (5)
 Generates a shuffled playlist from the songs available from your song directory.
 
-## Voice Activation (14)
+### Voice Activation (14)
 If you want to input a voice command to your player, run the Voice Controller module. After a second or so, you should see a message on your screen asking you to input your voice command. Here are just some of the commands you can control Smartify with:
 > * Hey Smartify, “Play Let Down by Radiohead” (optional: “at 25 seconds”)
 > * “Pause”
 > * “Skip one minute”
 
-## Motion Detection (In raspberrypi)
+### Motion Detection (In raspberrypi)
 If you want to input a gesture command to your player, run the IMU Controller module. The motion detection allows the user to play/pause, play the next song, and play the previous song. Hold the IMU on the palm of your hands with the wired pointed up on the front top with your palms facing left(for right hand) or facing right(for left hand)
 > * Play/Pause: Hand motion up and back to initial position
 > * Next Song: Hand motion right then back to initial position
 > * Previous Song: Hand motion left then back to initial position
 
-# **Smartify Player GUI Interface: Multiuser Player**
-## Transmit Song (7,8,9)
+## **Smartify Player GUI Interface: Multiuser Player**
+### Transmit Song (7,8,9)
 If you want to open a room to share the “playlist” you are listening to right now, you first would need to create a room to transmit your playlist to. To do this, do the following: 
 > * Enter a Room name to create a room(8) then press LOAD(9) to create the room.
 > * Toggle the Transmit song ON/OFF(7) to send the song you are currently listening to others who tune into your room.
 > * Anyone with the room name can join your room and listen in on what you are playing
 
-## Receive Song (10,11,12)
+### Receive Song (10,11,12)
 If you want to join a room to listen in to a “playlist” another user is listening to right now, you first would need to enter the room to receive from. To do this, do the following: 
 > * Enter the Room name you want to join(11), then press LOAD(12) to enter the room
 > * Toggle the Receive ON/OFF(10) to ON. If the Room is being transmitted to by a user, you will be able to hear their current song. If you do not have the same song file in your current playlist, we’ll just find it for you on youtube!
