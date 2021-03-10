@@ -14,6 +14,8 @@ Please use the command conda env create -f environment.yml \
 or \
 conda env update -f environment.yml 
 
+conda activate smartify
+
 For the current state of the Project, these are the main components:
 1. Smartify Music Player 
 2. Voice Controller
