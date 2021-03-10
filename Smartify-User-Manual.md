@@ -65,21 +65,34 @@ Run with python -m IMUControl.gesture [optional_room_name] with pwd (current dir
 Run with python -m VoiceRecognition.speechRun [optional_room_name] in /modules
 4. Emotion Detection module can be used directly from the Smartify Music player.
 
+![](https://i.ibb.co/L1m89RW/gui.png)
+![](https://i.ibb.co/q51J0CZ/Smartify-UI-Final.png)
+
 ## **Player Overview**
-1. Play/Pause button
-2. Stop button
-3. Previous song button
-4. Next song button
-5. Play random playlist button
-6. Activate emotion detection button
-7. Turn transmitter on and off switch
-8. Entry to input desired transmitter channel name
-9. Load specified transmitter channel
-10. Turn receiver on and off switch
-11. Entry to input desired receiver channel name
-12. Load specified receiver channel name
-13. Song progress bar and slider
-14. Activate Voice Command button 
+1. Turn transmitter on and off switch
+2. Entry to input desired transmitter channel name
+3. Load specified transmitter channel
+4. Turn receiver on and off switch
+5. Entry to input desired receiver channel name
+6. Load specified receiver channel name
+7. Activate emotion detection button
+8. Activate Voice Command button
+9. Play random playlist button
+10. Play/Pause button
+11. Stop button
+12. Previous song button
+13. Next song button
+14. Song progress bar and slider 
+15. Volume Slider
+
+ File: 
+* Add Song directory
+* Clear Smatify Data
+
+ Emotion:
+* Export Emotion Data
+* Import Emotion Data
+* Run Emotion Detection
 
 Note: Visuals of the player may vary by OS. Current model is not the final product.
 
@@ -100,27 +113,30 @@ Smartify Data is just a simple .csv file (comma-separated-value). Changing the �
 
 ### Create a Playlist
 There are 2 ways to create a playlist:
-> 1. Random Playlist (Button 5) 
-> 2. Emotion-based Playlist (Button 6)
+> 1. Random Playlist (Button 9) 
+> 2. Emotion-based Playlist (Button 7)
 > Read the next page for more instructions.
 
-### Playing/Pausing Songs (1-4, 13) 
-Now that you loaded the songs and created a playlist, the typical Music Player buttons (Buttons 1-4) should work properly. Simply click on the command you want to use.
+### Playing/Pausing Songs (10-14) 
+Now that you loaded the songs and created a playlist, the typical Music Player buttons (Buttons 10-13) should work properly. Simply click on the command you want to use.
 	
-To skip to a timestamp you want, simply drag the time slider (Button 13) to where you desire.
+To skip to a timestamp you want, simply drag the time slider (Button 14) to where you desire.
 Smartify Player GUI Interface: Solouser Player
 
-### Emotion Detection (6)
+### Volume (15)
+You can change the volume by using the volume slider(15). Sliding it to the left lowers the volume, sliding to the right raises the volume. 
+
+### Emotion Detection (7)
 Emotion Detection is a feature of the Smartify music player that allows the player to recognise your current emotion and plays a playlist of songs that matches your current emotions from the preset songs labeled to that emotion.
 
-### Random Playlist (5)
-Generates a shuffled playlist from the songs available from your song directory.
-
-### Voice Activation (14)
+### Voice Activation (8)
 If you want to input a voice command to your player, run the Voice Controller module. After a second or so, you should see a message on your screen asking you to input your voice command. Here are just some of the commands you can control Smartify with:
 * Hey Smartify, “Play Let Down by Radiohead” (optional: “at 25 seconds”)
 * “Pause”
 * “Skip one minute”
+
+### Random Playlist (9)
+Generates a shuffled playlist from the songs available from your song directory.
 
 ### Motion Detection (In raspberrypi)
 If you want to input a gesture command to your player, run the IMU Controller module. The motion detection allows the user to play/pause, play the next song, and play the previous song. Hold the IMU on the palm of your hands with the wired pointed up on the front top with your palms facing left(for right hand) or facing right(for left hand)
@@ -129,14 +145,14 @@ If you want to input a gesture command to your player, run the IMU Controller mo
 * Previous Song: Hand motion left then back to initial position
 
 ## **Smartify Player GUI Interface: Multiuser Player**
-### Transmit Song (7,8,9)
+### Transmit Song (1,2,3)
 If you want to open a room to share the “playlist” you are listening to right now, you first would need to create a room to transmit your playlist to. To do this, do the following: 
-* Enter a Room name to create a room(8) then press LOAD(9) to create the room.
-* Toggle the Transmit song ON/OFF(7) to send the song you are currently listening to others who tune into your room.
+* Enter a Room name to create a room(2) then press LOAD(3) to create the room.
+* Toggle the Transmit song ON/OFF(1) to send the song you are currently listening to others who tune into your room.
 * Anyone with the room name can join your room and listen in on what you are playing
 
-### Receive Song (10,11,12)
+### Receive Song (4,5,6)
 If you want to join a room to listen in to a “playlist” another user is listening to right now, you first would need to enter the room to receive from. To do this, do the following: 
-* Enter the Room name you want to join(11), then press LOAD(12) to enter the room
-* Toggle the Receive ON/OFF(10) to ON. If the Room is being transmitted to by a user, you will be able to hear their current song. If you do not have the same song file in your current playlist, we’ll just find it for you on YouTube!
+* Enter the Room name you want to join(5), then press LOAD(6) to enter the room
+* Toggle the Receive ON/OFF(4) to ON. If the Room is being transmitted to by a user, you will be able to hear their current song. If you do not have the same song file in your current playlist, we’ll just find it for you on YouTube!
 * As long as you have the room name, you will be able to join their room
