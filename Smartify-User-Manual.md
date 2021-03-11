@@ -57,6 +57,7 @@ Download the model.h5, and place it in modules/emotionDetection/model.h5
 Controller (IMU): You want to use BerryIMU as your Smartify Controller
 * Python3 Download Python
 * paho-mqtt (pip install paho-mqtt)
+* Store "modules" folder in the raspberrypi
  
 ## **How to Run the Modules**
 1. Smartify Music Player  -> gui_music_player.py \
@@ -111,6 +112,15 @@ If you want to use existing Smartify data to add the song directories, On the me
 
 Smartify Data is just a simple .csv file (comma-separated-value). Changing the “emotion” field in the .csv file will allow users to customize their playlist when using the Emotion-Detection Module. (Don’t forget to import Emotion Data in this case!)
 
+Emotion Labels:
+> 0 - Angry \
+> 1 - Disgusted \
+> 2 - Fearful \
+> 3 - Happy \
+> 4 - Neutral \
+> 5 - Sad \
+> 6 - Surprised
+
 ## **Smartify Player GUI Interface: Solouser Player**
 
 ### Create a Playlist
@@ -141,7 +151,9 @@ If you want to input a voice command to your player, run the Voice Controller mo
 Generates a shuffled playlist from the songs available from your song directory.
 
 ### Motion Detection (In raspberrypi)
-If you want to input a gesture command to your player, run the IMU Controller module. The motion detection allows the user to play/pause, play the next song, and play the previous song. Hold the IMU on the palm of your hands with the wired pointed up on the front top with your palms facing left(for right hand) or facing right(for left hand)
+If you want to input a gesture command to your player, run the IMU Controller module. \
+Run "python -m IMUControl.gesture" in directory modules \
+The motion detection allows the user to play/pause, play the next song, and play the previous song. Hold the IMU on the palm of your hands with the wired pointed up on the front top with your palms facing left(for right hand) or facing right(for left hand)
 * Play/Pause: Hand motion up and back to initial position
 * Next Song: Hand motion right then back to initial position
 * Previous Song: Hand motion left then back to initial position
