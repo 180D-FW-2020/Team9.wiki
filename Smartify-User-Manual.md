@@ -153,7 +153,7 @@ Generates a shuffled playlist from the songs available from your song directory.
 
 ### Motion Detection (In raspberrypi)
 If you want to input a gesture command to your player, run the IMU Controller module. \
-Run "python -m IMUControl.gesture/(reciever room)" in directory modules \
+Run "python -m IMUControl.gesture/(receiver room)" in directory modules \
 The motion detection allows the user to play/pause, play the next song, and play the previous song. Hold the IMU on the palm of your hands with the wired pointed up on the front top with your palms facing left(for right hand) or facing right(for left hand)
 * Play/Pause: Hand motion up and back to initial position
 * Next Song: Hand motion right then back to initial position
