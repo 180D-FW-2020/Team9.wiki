@@ -112,15 +112,6 @@ If you want to use existing Smartify data to add the song directories, On the me
 
 Smartify Data is just a simple .csv file (comma-separated-value). Changing the “emotion” field in the .csv file will allow users to customize their playlist when using the Emotion-Detection Module. (Don’t forget to import Emotion Data in this case!)
 
-Emotion Labels:
-> 0 - Angry \
-> 1 - Disgusted \
-> 2 - Fearful \
-> 3 - Happy \
-> 4 - Neutral \
-> 5 - Sad \
-> 6 - Surprised
-
 ## **Smartify Player GUI Interface: Solouser Player**
 
 ### Create a Playlist
@@ -139,7 +130,17 @@ Smartify Player GUI Interface: Solouser Player
 You can change the volume by using the volume slider(15). Sliding it to the left lowers the volume, sliding to the right raises the volume. 
 
 ### Emotion Detection (7)
-Emotion Detection is a feature of the Smartify music player that allows the player to recognise your current emotion and plays a playlist of songs that matches your current emotions from the preset songs labeled to that emotion.
+Emotion Detection is a feature of the Smartify music player that allows the player to recognise your current emotion and plays a playlist of songs that matches your current emotions from the preset songs labeled to that emotion. \
+To edit the emotion labels and add more songs to the emotions, Open the Smartify_Data.csv. You should see a file PATH for every song you have in your directory. Add the song artist, name, and the emotion label you would like for that song.
+
+Emotion Labels:
+> 0 - Angry \
+> 1 - Disgusted \
+> 2 - Fearful \
+> 3 - Happy \
+> 4 - Neutral \
+> 5 - Sad \
+> 6 - Surprised
 
 ### Voice Activation (8)
 If you want to input a voice command to your player, run the Voice Controller module. After a second or so, you should see a message on your screen asking you to input your voice command. Here are just some of the commands you can control Smartify with:
@@ -152,7 +153,7 @@ Generates a shuffled playlist from the songs available from your song directory.
 
 ### Motion Detection (In raspberrypi)
 If you want to input a gesture command to your player, run the IMU Controller module. \
-Run "python -m IMUControl.gesture" in directory modules \
+Run "python -m IMUControl.gesture/(reciever room)" in directory modules \
 The motion detection allows the user to play/pause, play the next song, and play the previous song. Hold the IMU on the palm of your hands with the wired pointed up on the front top with your palms facing left(for right hand) or facing right(for left hand)
 * Play/Pause: Hand motion up and back to initial position
 * Next Song: Hand motion right then back to initial position
